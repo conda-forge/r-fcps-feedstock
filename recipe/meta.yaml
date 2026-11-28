@@ -1,4 +1,4 @@
-{% set version = "1.4.3" %}
+{% set version = "1.5.0" %}
 {% set posix = 'm2-' if win else '' %}
 
 package:
@@ -9,7 +9,7 @@ source:
   url:
     - {{ cran_mirror }}/src/contrib/FCPS_{{ version }}.tar.gz
     - {{ cran_mirror }}/src/contrib/Archive/FCPS/FCPS_{{ version }}.tar.gz
-  sha256: 63cf8b6d3a0457dc7e7fb3c6654f56ee486fe789cdf5e0770bbbc1076e46d659
+  sha256: 4a96d5a52d28ffc268e8db9c2b338f5e86202bd38ba55d703a102477833f689d
 
 build:
   number: 0

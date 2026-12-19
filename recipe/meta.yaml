@@ -3,7 +3,7 @@
 
 package:
   name: r-fcps
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 4a96d5a52d28ffc268e8db9c2b338f5e86202bd38ba55d703a102477833f689d
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
